@@ -1,0 +1,101 @@
+﻿ID,URL,Actual Label,Predicted Label,Suspicion Score,Detected Indicators,Outcome
+1,https://www.cassproject.org,Legitimate,Legitimate,0,,TN
+2,https://www.paademode.com,Legitimate,Legitimate,0,,TN
+3,https://www.myhealthyfit.com,Legitimate,Legitimate,0,,TN
+4,https://maildinshaakckjnw608.web.app/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+5,https://aol-105503.weeblysite.com/,Phishing,Phishing,1,The hostname contains excessive digits.,TP
+6,https://rebrand.ly/u5d2bu0,Phishing,Legitimate,0,,FN
+7,https://currentlyattyahoologinmaill.weebly.com/,Phishing,Phishing,1,The hostname is unusually long.,TP
+8,https://www.peteinfo.com,Legitimate,Legitimate,0,,TN
+9,http://www.malaysianscoop.com,Phishing,Legitimate,0,,FN
+10,https://firebasestorage.googleapis.com/v0/b/hsjasjsdskasksdk006.appspot.com/o/59255.html?alt=media&token=b6cf805c-f8b7-4777-97bb-cf3e643f2a98/,Phishing,Phishing,1,The URL is unusually long (more than 75 characters).,TP
+11,http://www.grrrff2452.com,Phishing,Phishing,1,The hostname contains excessive digits.,TP
+12,http://www.goun-etc-jp.popind.azzkmcx.cn/jp,Phishing,Phishing,2,The hostname is unusually long.; The hostname contains multiple hyphens.,TP
+13,https://www.signswithanattitude.com,Legitimate,Legitimate,0,,TN
+14,http://www.1zn5m7x5hr16.top,Phishing,Phishing,1,The hostname contains excessive digits.,TP
+15,https://www.moca-news.net,Legitimate,Legitimate,0,,TN
+16,https://osborne-legal-0utlook.firebaseapp.com/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains multiple hyphens.; The URL uses a free hosting platform.,TP
+17,https://www.plantamed.com.br,Legitimate,Legitimate,0,,TN
+18,https://www.cinejosh.com,Legitimate,Legitimate,0,,TN
+19,https://wwxhajudjgwjklckvzgs17.firebaseapp.com/,Phishing,Phishing,2,The hostname is unusually long.; The URL uses a free hosting platform.,TP
+20,http://www.iran-adli-ir.ga,Phishing,Phishing,1,The hostname contains multiple hyphens.,TP
+21,https://www.mmstadium.com,Legitimate,Legitimate,0,,TN
+22,https://www.wscs.info,Legitimate,Legitimate,0,,TN
+23,http://www.microsoftmirror.mrbasic.com,Phishing,Phishing,1,The hostname is unusually long.,TP
+24,http://builder-quote.gsdev.co.uk/updaterequired/t-on/,Phishing,Legitimate,0,,FN
+25,https://www.worldenergy.net,Legitimate,Legitimate,0,,TN
+26,http://www.slzsb.net,Phishing,Legitimate,0,,FN
+27,http://organisasi.bulungan.go.id/public/xfjxkgctxyqknt5wmzdi9cq3qzpnjmeg,Phishing,Legitimate,0,,FN
+28,https://www.news.janegoodall.org,Legitimate,Legitimate,0,,TN
+29,https://prestamoescolar2023.com/,Phishing,Phishing,1,The hostname contains excessive digits.,TP
+30,https://www.mera400.pl,Legitimate,Legitimate,0,,TN
+31,http://www.baranweddings.com,Phishing,Legitimate,0,,FN
+32,https://zimbra-officelogin.firebaseapp.com/,Phishing,Phishing,2,The hostname is unusually long.; The URL uses a free hosting platform.,TP
+33,https://www.discoverytours.com.my,Legitimate,Legitimate,0,,TN
+34,https://boom-a.web.app/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+35,https://www.sporcle.com,Legitimate,Legitimate,0,,TN
+36,http://www.alimahjour.com,Phishing,Legitimate,0,,FN
+37,https://www.sor.ro,Legitimate,Legitimate,0,,TN
+38,https://www.mtbs3d.com,Legitimate,Legitimate,0,,TN
+39,https://vnreintka6.firebaseapp.com/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+40,https://3453454435345345--23453455345345.repl.co/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains multiple hyphens.; The hostname contains excessive digits.,TP
+41,https://s8fa-ip.firebaseapp.com/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+42,https://outh-bitpanda.web.app/login,Phishing,Phishing,2,The URL contains account-related words: login.; The URL uses a free hosting platform.,TP
+43,https://celni-f7j.firebaseapp.com/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+44,https://www.huntingact.org,Legitimate,Legitimate,0,,TN
+45,http://www.capitalbravo.ru,Phishing,Legitimate,0,,FN
+46,https://fb-restriction-appeal-6bafa.firebaseapp.com/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains multiple hyphens.; The URL uses a free hosting platform.,TP
+47,https://www.hamburger-reformation.de,Legitimate,Legitimate,0,,TN
+48,https://att-106214.weeblysite.com/,Phishing,Phishing,1,The hostname contains excessive digits.,TP
+49,https://www.uuum.jp,Legitimate,Legitimate,0,,TN
+50,https://fb-metacase2357168924790128351.firebaseapp.com/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains excessive digits.; The URL uses a free hosting platform.,TP
+51,http://www.estcp.com,Phishing,Legitimate,0,,FN
+52,http://www.windowofficeupdate.com,Phishing,Legitimate,0,,FN
+53,http://www.lydiantemps.co.uk,Phishing,Legitimate,0,,FN
+54,http://www.eblagh-sana-electronik.cf,Phishing,Phishing,1,The hostname contains multiple hyphens.,TP
+55,https://fonctiont-post.web.app/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+56,https://www.zm.com.br,Legitimate,Legitimate,0,,TN
+57,https://dev-ban-itaupyseguridad.pantheonsite.io/,Phishing,Phishing,2,The hostname is unusually long.; The hostname contains multiple hyphens.,TP
+58,https://www.wbs.co.jp,Legitimate,Legitimate,0,,TN
+59,http://www.goodmorningpaname.com,Phishing,Legitimate,0,,FN
+60,https://www.hewale.net,Legitimate,Legitimate,0,,TN
+61,https://www.brswimwear.com,Legitimate,Legitimate,0,,TN
+62,https://www.tee-app.com,Legitimate,Legitimate,0,,TN
+63,https://www.boxturtles.com,Legitimate,Legitimate,0,,TN
+64,https://dhlexpresse-qa.com/public/lasnmog3bil7uamfswnpqwe92xwvbxm2,Phishing,Legitimate,0,,FN
+65,https://www.atelierozmoz.be,Legitimate,Legitimate,0,,TN
+66,https://www.harmonicinc.com,Legitimate,Legitimate,0,,TN
+67,https://galcia--login-arg.repl.co/,Phishing,Phishing,2,The URL contains account-related words: login.; The hostname contains multiple hyphens.,TP
+68,https://www.kmu.edu.tw,Legitimate,Legitimate,0,,TN
+69,https://www.everystudent.com,Legitimate,Legitimate,0,,TN
+70,https://www.shiatv.net,Legitimate,Legitimate,0,,TN
+71,https://www.usehammock.com,Legitimate,Legitimate,0,,TN
+72,https://jposdmu.com/,Phishing,Legitimate,0,,FN
+73,https://www.historync.org,Legitimate,Legitimate,0,,TN
+74,http://ddolko.blogspot.com/,Phishing,Phishing,1,The URL uses a free hosting platform.,TP
+75,https://www.webbdeepsky.com,Legitimate,Legitimate,0,,TN
+76,https://www.leathercouncil.org,Legitimate,Legitimate,0,,TN
+77,https://www.massterpenes.com,Legitimate,Legitimate,0,,TN
+78,http://www.hurstvillecollectablesfair.com/serverlist/a/,Phishing,Phishing,1,The hostname is unusually long.,TP
+79,https://www.sovrn.com,Legitimate,Legitimate,0,,TN
+80,https://www.toshin.com,Legitimate,Legitimate,0,,TN
+81,https://www.jointhealthmagazine.com,Legitimate,Legitimate,0,,TN
+82,https://www.local1259iaff.org,Legitimate,Phishing,1,The hostname contains excessive digits.,FP
+83,https://allegroiokalnie7info.67564534.xyz/ipemvqt7?from_sms=1,Phishing,Phishing,2,The hostname is unusually long.; The hostname contains excessive digits.,TP
+84,http://www.datemyso.com,Phishing,Legitimate,0,,FN
+85,http://www.woodandthimble.com/www.labanquepostale.fr/,Phishing,Legitimate,0,,FN
+86,https://www.wausauschools.org,Legitimate,Legitimate,0,,TN
+87,http://att-yahoo-mail-108533.weeblysite.com/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains multiple hyphens.; The hostname contains excessive digits.,TP
+88,https://mail.deliverylifesupport.com/public/0o0gnzbfrwsomfrhxhdhsyslsiwmyrqp,Phishing,Phishing,1,The URL is unusually long (more than 75 characters).,TP
+89,https://29d6950e-0d73-4433-b20d-114c0cc18ead.id.repl.co/,Phishing,Phishing,3,The hostname is unusually long.; The hostname contains multiple hyphens.; The hostname contains excessive digits.,TP
+90,https://www.ymcafoxcities.org,Legitimate,Legitimate,0,,TN
+91,https://www.vala.ma,Legitimate,Legitimate,0,,TN
+92,https://www.gymx-app.de,Legitimate,Legitimate,0,,TN
+93,https://www.ovsd.org,Legitimate,Legitimate,0,,TN
+94,https://www.ketteringtownfc.com,Legitimate,Legitimate,0,,TN
+95,https://eeww-b4114.firebaseapp.com/,Phishing,Phishing,2,The hostname contains excessive digits.; The URL uses a free hosting platform.,TP
+96,https://www.autotech-co.com,Legitimate,Legitimate,0,,TN
+97,https://www.jusline.at,Legitimate,Legitimate,0,,TN
+98,http://www.plsskq.com,Phishing,Legitimate,0,,FN
+99,https://www.aiayu.com,Legitimate,Legitimate,0,,TN
+100,https://www.diemon.com,Legitimate,Legitimate,0,,TN
