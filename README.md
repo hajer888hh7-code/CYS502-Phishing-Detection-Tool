@@ -1,6 +1,5 @@
 # CYS502-Phishing-Detection-Tool
 
-# Phishing Detection Tool
 
 A Python-based phishing URL detection tool developed for the CYS502 Network Security course at Imam Abdulrahman Bin Faisal University.
 
